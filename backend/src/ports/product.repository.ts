@@ -1,0 +1,7 @@
+import { Product } from '../domain/product';
+
+export const PRODUCT_REPOSITORY = 'PRODUCT_REPOSITORY';
+
+export interface ProductRepository {
+  findAll(): Promise<Product[]>;
+}
